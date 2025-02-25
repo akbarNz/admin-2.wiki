@@ -104,7 +104,7 @@ docker exec -it app-web-exemple-db-1 mysql -u root -p  # puis exécuter SHOW DAT
 curl localhost:3000
 ```
 
-Captures d’écran prises comme preuve.
+Captures d’écran prises comme preuve
 
 ---
 
