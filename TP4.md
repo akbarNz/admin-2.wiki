@@ -1,10 +1,10 @@
 
 # TP 4 step :
 
-""" 
+```
 sudo apt update 
 sudo apt install -y bind9 
-"""
+```
 ### Dans /etc/bind/named.conf.options : 
 
 """
