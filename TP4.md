@@ -1,10 +1,13 @@
 
 # TP 4 step :
 
-### sudo apt update 
-### sudo apt install -y bind9 
+""" 
+sudo apt update 
+sudo apt install -y bind9 
+"""
 ### Dans /etc/bind/named.conf.options : 
 
+"""
 options {
   directory "/var/cache/bind";
   // version statement for security to avoid hacking known weaknesses
@@ -14,7 +17,7 @@ options {
   allow-query-cache { none; };
   recursion no;
 };
-
+""" 
 ### Dans /etc/bind/named.conf.local : 
 
 
